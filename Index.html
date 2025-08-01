@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>專業預訂系統</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background-color: #f8f9fa;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+    iframe {
+      flex: 1;
+      width: 100%;
+      border: none;
+      background-color: white;
+    }
+    #loading {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      font-size: 1.2em;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">正在載入預訂系統...</div>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbwvVSZKHzqPbtvTp70q6uUVnbBlhQOxUOqZJEj884cwmx-gaDxSTJQTMm4lGaU5joyZEA/exec"
+    sandbox="allow-same-origin allow-scripts allow-forms allow-popups"
+    onload="document.getElementById('loading').style.display = 'none';"
+    title="線上預訂系統"
+  ></iframe>
+</body>
+</html>
